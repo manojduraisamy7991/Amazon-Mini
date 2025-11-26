@@ -15,8 +15,8 @@ export default function ProductCard({ product }: { product: any }) {
       <h3>{product.title}</h3>
       <p>₹ {product.price}</p>
       <div style={{display:"flex",gap:8}}>
-        <button onClick={handleAdd}>Add to cart</button>
-        <Link href={`/product/${product.id}`}><button>View</button></Link>
+        <button onClick={handleAdd}className="cursor-pointer">Add to cart</button>
+        <Link href={`/product/${product.id}`} className="cursor-pointer"><button>View</button></Link>
       </div>
     </div>
   );
